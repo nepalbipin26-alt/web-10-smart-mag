@@ -1,0 +1,225 @@
+:root {
+    --heading-font: "Saira semi condensed", sans-serif;
+    --primary-color: rgb(250, 5, 123);
+}
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+ul{
+    list-style: none;
+}
+body{
+     font-family: "Inter", sans-serif;
+     font-size: 16px;
+     line-height: 24px;
+     font-weight: 400;
+     color: black;
+}
+img{
+    height: 100%;
+    width: 100%;
+}
+/*header css*/
+header .black{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+padding: 10px 20px;
+}
+header .black ul{
+    display: flex;
+    gap: 20px;
+}
+header .white{
+    display: flex;
+    padding: 20px 50px;
+    background-color: white;
+    justify-content: space-between;
+    text-align: center;
+}
+header .white ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 20px 0px;    
+  }
+header .logo{
+    padding-left: 30px;
+}
+header .white button{
+padding: 30px;
+height: 30px;
+width: 30px;
+}
+header .white .buttons{
+    display: flex;
+    gap: 20px;
+}
+header .white .buttons button{
+    background-color: transparent;
+    border: none;
+    font-size: 20px;
+}
+.container {
+    max-width: 1320px;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.header-one {
+    text-transform: uppercase;
+    font-family: "Saira semi condensed", sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 29px;
+    color: rgb(250, 5, 123);
+    letter-spacing: 1px;
+    margin: 30px 0px;
+
+}
+
+.wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+
+}
+
+.newscard img {
+    font-family: "inter" sans-serif;
+    font-size: 14px;
+    line-height: 21px;
+    font-weight: 400;
+    height: 300px;
+
+}
+
+.wrapper h3 {
+    font-family: "saira semi condensed", sans-serif;
+    font-size: 21px;
+    line-height: 29px;
+    font-weight: 600;
+    margin: 20px 0px;
+}
+
+.bipin-trending .wrapper time {
+    font-size: 12px;
+    font-family: "inter" sans-sefri;
+
+    font-weight: 400;
+    line-height: 18px;
+    color: rgb(138, 138, 138);
+
+}
+
+
+
+.bipin-information {
+    height: 400px
+}
+
+.bipin-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin: 50px 0px;
+    gap: 20px;
+}
+
+.bipin-wrapper .jugal h3 {
+    font-family: "saira semi condensed", sans-serif;
+    font-size: 21px;
+    line-height: 29px;
+    font-weight: 600;
+    margin: 20px 0px;
+
+}
+
+.bipin-wrapper .jugal time {
+    font-size: 12px;
+    font-family: "inter" sans-sefri;
+
+    font-weight: 400;
+    line-height: 18px;
+    color: rgb(138, 138, 138);
+
+}
+
+.gadget-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.bipin-gadget .gadget-wrapper h3 {
+    font-family: "saira semi condensed", sans-serif;
+    font-size: 21px;
+    line-height: 29px;
+    font-weight: 600;
+    margin: 20px 0px;
+}
+
+.gadget-wrapper time {
+    font-family: "inter", sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 18px;
+    color: rgb(138, 138, 138);
+}
+.tag-wrapper{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+/*---------banner css----*/
+.banner-card {
+    position: relative;
+   
+}
+.banner-card .details{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    color: white;
+    padding: 20px;
+}
+.banner-card .details .category {
+    background-color: var(--primary-color);
+    padding: 2px 5px;
+    border-radius: 1px;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1px;
+
+}
+.banner-card .details h2 {
+    font-family: var(--heading-font);
+    font-size: 33px;
+    font-weight: 600;
+    line-height: 40px;
+    margin: 10px 0;
+}
+.banner-card .details p {
+    font-size: 14px;
+    color: #cccccc;
+    font-weight: 500;
+}
+
+
+.banner-selection {
+    display: grid;
+    grid-template-columns:2fr 1fr;
+    grid-template-rows: 250px 250px;
+    gap: 2px 4px;
+
+}
+.banner-card:first-child {
+    grid-row: span 2;
+}
